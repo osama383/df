@@ -1,14 +1,14 @@
 let mapleader = ";"
 
-nnoremap <leader>s :r! cat ~/dev/df/snippets/
+nnoremap <leader>s :r! cat ~/df/snippets/
 
-so ~/dev/df/vim/vim.vim
-so ~/dev/df/vim/file_jk.vim
-so ~/dev/df/vim/c.vim
-so ~/dev/df/vim/sql.vim
-so ~/dev/df/vim/markdown.vim
-so ~/dev/df/vim/go_dart.vim
-so ~/dev/df/vim/flash_line.vim
+so ~/df/vim/vim.vim
+so ~/df/vim/file_jk.vim
+so ~/df/vim/c.vim
+so ~/df/vim/sql.vim
+so ~/df/vim/markdown.vim
+so ~/df/vim/go_dart.vim
+so ~/df/vim/flash_line.vim
 
 inoremap < <><left>
 inoremap ( ()<left>

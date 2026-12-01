@@ -7,6 +7,10 @@
 
 alias rebuild_suckless='rm config.h && make clean && make && sudo make install'
 
+alias aaclock='watch -t -n 1 "date +%T"'
+alias ciaclean='git branch --merged origin/main | grep -vE "^\s*(\*|main|staging)" | xargs -n 1 git branch -d'
+alias aaonliddown='xrandr --output eDP-1 --off'
+
 my_branch='settings-v2'
 # alias cc='clang'
 alias sbup='brew upgrade supabase'
