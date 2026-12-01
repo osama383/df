@@ -10,6 +10,8 @@ so ~/df/vim/markdown.vim
 so ~/df/vim/go_dart.vim
 so ~/df/vim/flash_line.vim
 
+inoremap n0w <C-o>:r!date<cr><c-o>$<cr>-----------------------------------------------------------------------------------<cr><cr><cr><cr><up><up><up>
+
 inoremap < <><left>
 inoremap ( ()<left>
 inoremap [ []<left>
