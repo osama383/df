@@ -12,10 +12,12 @@ alias ciaclean='git branch --merged origin/main | grep -vE "^\s*(\*|main|staging
 alias aaonliddown='xrandr --output eDP-1 --off'
 
 my_branch='settings-v2'
-# alias cc='clang'
+
 alias sbup='brew upgrade supabase'
-alias og='v ~/small_talk/g.md'
+alias ol='v ~/logs/journal'
+alias og='v ~/logs/g.md'
 alias library_card='echo -n "4090008710672" | xclip -selection clipboard'
+
 alias wifi_boost='sudo iw wlan0 set power_save off'
 alias wifi_status='iw wlan0 get power_save'
 
@@ -24,7 +26,7 @@ alias wifi_connect='echo "sudo nmcli device wifi connect SSID password \"passwor
 
 alias c='cd ~/dev/projects/c/'
 alias go='cd ~/dev/projects/gantry_ops/'
-alias fb='cd ~/small_talk/go_fb/'
+alias fb='cd ~/logs/go_fb/'
 alias da='dart analyze ~/dev/projects/gantry_ops/apps/lr_client'
 alias dfa='dart fix --apply  ~/dev/projects/gantry_ops/apps/lr_client'
 alias gk='~/dev/projects/gantry_ops/never_commit/raise_kong_url_limit.sh'
@@ -91,6 +93,7 @@ alias gwipp='gwip && gP';
 alias acid='gA;g ci -m "$(date)"';
 
 export DATABASE_URL="postgresql://postgres:postgres@127.0.0.1:54322/postgres" # default password is postgres
+# spqlgo is not specific to gantry ops
 alias psqlgo='psql postgresql://postgres:postgres@127.0.0.1:54322/postgres' # default password is postgres
 
 
@@ -136,4 +139,3 @@ gopro() {
 
 ~/dev/projects/c/greetings "Master $(logname)"
 #echo "⚡ Shell re-armed at $(date). Proceed."  
-#sudo timedatectl set-time "2026-08-28 09:04:10"

@@ -1,21 +1,21 @@
-CREATE FUNCTION function_name(
+create function function_name(
 	param_list
 )
-RETURNS TRIGGER
-LANGUAGE PLPGSQL
-AS
+returns trigger
+language plpgsql
+as
 $$
-DECLARE
+declare
 	-- variable declaration
-BEGIN
+begin
 	-- logic
-	RETURN NEW;
-END;
+	return new;
+end;
 $$;
 
-CREATE TRIGGER trigger_name
-	{BEFORE | AFTER} { event }
-	ON table_name
-	[FOR [EACH] { ROW | STATEMENT }]
-	WHEN (OLD.status <> 'completed' AND NEW.status = 'completed')
-	EXECUTE PROCEDURE trigger_function
+create trigger trigger_name
+	{before | after} { event }
+	on table_name
+	[for [each] { row | statement }]
+	when (old.status <> 'completed' and new.status = 'completed')
+	execute procedure trigger_function

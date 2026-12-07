@@ -1,13 +1,13 @@
-CREATE FUNCTION function_name(
+create function function_name(
 	param_list
 )
-RETURNS return_type
-LANGUAGE PLPGSQL
-AS
+returns return_type
+language plpgsql
+as
 $$
-DECLARE
+declare
 	-- variable declaration
-BEGIN
+begin
 	-- logic
-END;
+end;
 $$;

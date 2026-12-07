@@ -1,1 +1,1 @@
-CREATE TYPE enum_name AS ENUM('value1', 'value2', 'value3', ...);
+create type enum_name as enum('value1', 'value2', 'value3', ...);
