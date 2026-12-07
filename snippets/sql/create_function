@@ -3,8 +3,7 @@ create function function_name(
 )
 returns return_type
 language plpgsql
-as
-$$
+as $$
 declare
 	-- variable declaration
 begin
